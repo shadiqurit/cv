@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "monotonous-spacing",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-17T04:09:03.515Z",
+        "reason": "A4 print CV uses varied millimeter (mm) spacing scale (1mm-18mm) to preserve exact 2-page pagination"
+      }
+    ]
+  }
+}
